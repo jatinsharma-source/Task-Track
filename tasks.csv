@@ -1,0 +1,6 @@
+id,name,description,category,priority,due_date,status,completed_date
+1,Complete Python assignment,Finish chapter 5 exercises,Academic,High,05-12-2026,Completed,04-12-2026
+2,Prepare for Maths test,Revise integration and matrices,Academic,High,06-12-2026,Pending,
+3,Complete ML project,Build the prediction model,Project,Medium,08-12-2026,In Progress,
+4,Read a book,Read 20 pages of a novel,Personal,Low,10-12-2026,Pending,
+5,Revise SQL,Practise joins and subqueries,Academic,Medium,07-12-2026,Completed,05-12-2026
